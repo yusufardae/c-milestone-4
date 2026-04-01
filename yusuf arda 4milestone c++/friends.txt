@@ -1,0 +1,5 @@
+Ali|Yilmaz|20|1.75|70|85
+Ayse|Kaya|19|1.68|58|90
+Mehmet|Demir|21|1.82|78|72
+Zeynep|Arslan|22|1.7|60|88
+Can|Celik|20|1.76|74|83
